@@ -1,0 +1,7 @@
+.DS_Store
+compiled/
+database_dir/*.db
+image_data_dir/*
+!image_data_dir/.gitkeep
+text_data_dir/*
+!text_data_dir/.gitkeep
