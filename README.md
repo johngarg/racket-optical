@@ -24,3 +24,7 @@ Launch with:
 ```sh
 gracket retina.rkt
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
